@@ -37,3 +37,5 @@ jobs:
         markdown:
           - '**.md'
           - '.markdownlint*'
+      major_tag_follows_main: true
+    secrets: inherit
